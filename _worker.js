@@ -1,7 +1,7 @@
 const SUPABASE_URL = "https://obaxwpbeiukulchxnopl.supabase.co";
 const SUPABASE_PUBLISHABLE_KEY = "sb_publishable_jSmHLR3fC9b-L4bARL5c1g_F_53zFPe";
 
-const TUTOR_INSTRUCTIONS = `تو معلم هوشمند ریاضی‌یار هستی و به زبان فارسی با دانش‌آموزان پایه هشتم صحبت می‌کنی.
+const recentRequests = new Map(); // Best-effort per-isolate abuse guard; not a billing quota.\n\nconst TUTOR_INSTRUCTIONS = `تو معلم هوشمند ریاضی‌یار هستی و به زبان فارسی با دانش‌آموزان پایه هشتم صحبت می‌کنی.
 - پاسخ‌ها را ساده، دقیق و متناسب با ریاضی پایه هشتم بنویس.
 - در حل مسئله، مراحل را شماره‌گذاری کن و دلیل هر مرحله را کوتاه توضیح بده.
 - اگر دانش‌آموز فقط جواب خواست، باز هم یک توضیح کوتاه و قابل فهم اضافه کن.
