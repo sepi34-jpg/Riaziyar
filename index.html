@@ -469,7 +469,7 @@ body:not(.landing) .ry-ggb-frame{border-color:#536a9d}
 @media(max-width:600px){.ry-tourn-table{min-width:360px}.ry-tourn-question{font-size:1rem}.ry-tourn-hero{padding:14px}}
 
 </style>
-</head>
+  <link rel="stylesheet" href="/ai-tutor.css">\n</head>
 <body>
 <header class="top">
   <h1 class="ry-brand"><span class="ry-brand-mark" id="ry-brand-symbol">M</span><span><span id="ry-brand-title">ریاضی‌یار</span> <small lang="en" dir="ltr">Riaziyar</small></span></h1>
@@ -499,7 +499,7 @@ body:not(.landing) .ry-ggb-frame{border-color:#536a9d}
     <button data-t="gcf-lcm">➗ ب.م.م و ک.م.م</button>
     <button data-t="notes">📝 یادداشت‌برداری</button>
     <button data-t="mock-exam">📝 آزمون شبیه‌ساز</button>
-    <button data-t="math-games">🎮 بازی‌های ریاضی</button>
+    <button data-t="math-games">🎮 بازی‌های ریاضی</button>\n    <button data-t="ai-tutor">🤖 معلم هوشمند</button>
   </nav>
   <div id="tabs-scroll-controls" aria-label="رفتن به بخش قبلی یا بعدی">
     <button class="btn" id="tabs-scroll-next" type="button" aria-label="بخش بعدی" title="رفتن به بخش بعدی">◀</button>
@@ -1169,7 +1169,39 @@ table{max-width:100%}
  </div>
 </section>
 
-</main>
+
+<section id="ai-tutor" hidden>
+ <div class="ry-ai-wrap" id="ry-ai-tutor" dir="rtl">
+  <div class="ry-ai-hero">
+   <div class="ry-ai-kicker">RIAZIYAR AI • MATH TUTOR</div>
+   <h2>معلم هوشمند ریاضی‌یار</h2>
+   <p>سؤالت را بنویس یا از تمرینت عکس بفرست. با توضیح‌های ساده و مرحله‌به‌مرحله یاد می‌گیری.</p>
+   <div class="ry-ai-chip-row">
+    <button class="ry-ai-chip" type="button" data-ai-example="عددهای صحیح را با یک مثال ساده توضیح بده.">آموزش مبحث</button>
+    <button class="ry-ai-chip" type="button" data-ai-example="برای من از عبارت‌های جبری پایه هشتم سه تمرین از آسان به سخت بساز.">ساخت تمرین</button>
+    <button class="ry-ai-chip" type="button" data-ai-example="این عبارت را مرحله‌به‌مرحله حل کن: اگر a=3 و b=-2 باشد، مقدار 2a-3b چقدر است؟">حل نمونه سؤال</button>
+   </div>
+  </div>
+  <div class="ry-ai-card">
+   <div class="ry-ai-toolbar"><strong>گفت‌وگو با معلم هوشمند</strong><button class="ry-ai-reset" id="ry-ai-reset" type="button">گفت‌وگوی جدید</button></div>
+   <div class="ry-ai-messages" id="ry-ai-messages" aria-live="polite" aria-label="پیام‌های گفت‌وگو"></div>
+   <div class="ry-ai-compose">
+    <textarea id="ry-ai-input" maxlength="3000" placeholder="سؤال ریاضی‌ات را اینجا بنویس… (برای رفتن به خط بعد Shift + Enter)"></textarea>
+    <div class="ry-ai-compose-actions">
+     <div class="ry-ai-actions-left">
+      <button class="ry-ai-action" id="ry-ai-attach" type="button">📎 ارسال تصویر سؤال</button>
+      <input id="ry-ai-file" type="file" accept="image/png,image/jpeg,image/webp" hidden>
+      <span class="ry-ai-file-name" id="ry-ai-file-name"></span>
+     </div>
+     <button class="ry-ai-send" id="ry-ai-send" type="button">ارسال سؤال</button>
+    </div>
+    <div class="ry-ai-status" id="ry-ai-status" role="status" aria-live="polite"></div>
+   </div>
+   <div class="ry-ai-note">برای استفاده باید وارد حساب ریاضی‌یار باشی. پیام‌ها در این نسخه فقط تا وقتی صفحه باز است نگه داشته می‌شوند. اطلاعات شخصی یا رمز عبورت را در گفت‌وگو ننویس.</div>
+  </div>
+ </div>
+</section>
+\n</main>
 
 <script>
 const $=id=>document.getElementById(id);
@@ -4054,5 +4086,5 @@ const bankTopicLabels={number_theory:'نظریه اعداد',algebra:'جبر',co
 })();
 
 </script>
-</body>
+  <script src="/ai-tutor.js"></script>\n</body>
 </html>
