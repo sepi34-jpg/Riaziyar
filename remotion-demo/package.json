@@ -1,0 +1,15 @@
+{
+  "name": "sepi-remotion-studio",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "studio": "remotion studio src/index.jsx --host 0.0.0.0",
+    "render": "remotion render src/index.jsx Intro out/intro.mp4"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.0",
+    "remotion": "^4.0.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  }
+}
